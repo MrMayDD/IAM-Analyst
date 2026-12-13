@@ -67,9 +67,6 @@ Permissions were checked with the **Effective Access** tool (Advanced Security S
 | Julien FABIO (Finance) | IT-Team | No access | ✅ Pass |
 | Junior MARCEL (IT) | IT-Transverse | Read and write | ✅ Pass |
 
-![Julien on IT-Transverse: read only](screenshots/08-julien-it-transverse.png)
-![Julien on IT-Team: no access](screenshots/09-julien-it-team.png)
-![Junior on IT-Transverse: read and write](screenshots/10-junior-it-transverse.png)
 
 ## 5. Skills demonstrated
 Active Directory Domain Services, OU design, security groups and group nesting, RBAC, least privilege, NTFS and share permissions, access testing, virtualization (VirtualBox), documentation.
